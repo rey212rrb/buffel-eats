@@ -1,0 +1,86 @@
+/* Color dorado para los títulos de categoría e iconos */
+.text-gold {
+    color: var(--buffel-gold);
+}
+
+/* Estilo de la Tarjeta */
+.card-product {
+    border-radius: 12px;
+    overflow: hidden; /* Para que la imagen respete el redondeo */
+    transition: transform 0.2s ease-in-out;
+}
+
+.card-product:hover {
+    transform: translateY(-5px); /* Pequeño salto al pasar el mouse */
+}
+
+/* Ajuste de la imagen */
+.card-product .card-img-top {
+    height: 180px;
+    object-fit: cover; /* Para que las fotos no se deformen */
+}
+
+/* Estilo del precio */
+.price-tag {
+    color: var(--buffel-gold);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Ajuste del fondo de la página para que resalten las cartas blancas */
+body {
+    background-color: #042617; /* Verde aún más oscuro como en tu imagen */
+}
+
+.category-header {
+    border-left: 5px solid var(--buffel-gold); /* Una barrita dorada a la izquierda del título */
+    padding-left: 15px;
+    margin-top: 3rem !important; /* Da más espacio entre secciones */
+}
+
+/* Color dorado para combinar con tu logo */
+.btn-gold {
+    background-color: #D4AF37;
+    color: white;
+    border: none;
+}
+
+.btn-gold:hover {
+    background-color: #b8962e;
+    color: white;
+}
+
+/* Estilo para el botón flotante sobre la imagen */
+.btn-add-float {
+    position: absolute;
+    bottom: -15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: transform 0.2s;
+}
+
+.btn-add-float:hover {
+    transform: scale(1.1);
+}
+
+/* Personalización del botón de contorno verde */
+.btn-outline-success {
+    border-color: #042617;
+    color: #042617;
+}
+
+.btn-outline-success:hover {
+    background-color: #042617;
+    border-color: #042617;
+}
+
+.card-product .card-text {
+    min-height: 40px; /* Ajusta este valor según tu descripción más larga */
+    margin-bottom: 15px;
+}
