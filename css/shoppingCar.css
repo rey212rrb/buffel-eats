@@ -1,4 +1,3 @@
-/* Estilo de la tarjeta del carrito */
 .card-cart {
     border-radius: 15px;
     transition: transform 0.2s;
@@ -10,7 +9,6 @@
     object-fit: cover;
 }
 
-/* Botón de ordenar con el verde de Büffel Eats */
 .btn-order {
     background-color: var(--buffel-green) !important;
     border: none;
@@ -22,7 +20,6 @@
     transform: scale(1.02);
 }
 
-/* Texto de precios */
 .text-success {
-    color: #0a4d2e !important; /* Un verde más oscuro para que resalte en fondo blanco */
+    color: #0a4d2e !important; 
 }

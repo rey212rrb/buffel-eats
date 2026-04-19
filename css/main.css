@@ -1,4 +1,4 @@
-/* Variables para facilitar cambios después */
+
 @import url('menu.css');
 @import url('shoppingCar.css');
 @import url('order.css');
@@ -22,21 +22,20 @@
 .cart-indicator {
     background-color: var(--buffel-pill-bg);
     color: var(--buffel-gold);
-    border-radius: 50px; /* Hace el efecto de píldora */
+    border-radius: 50px; 
     font-size: 0.9rem;
     font-weight: 500;
 }
 
-/* Ajuste de iconos (usando Bootstrap Icons) */
 .bi {
     font-size: 1.2rem;
 }
 
 .buffel-footer {
-    background-color: var(--buffel-green); /* El verde que definimos antes */
-    color: rgba(255, 255, 255, 0.7); /* Blanco suavizado para elegancia */
+    background-color: var(--buffel-green); 
+    color: rgba(255, 255, 255, 0.7); 
     padding: 60px 0 30px 0;
-    border-top: 3px solid var(--buffel-gold); /* Una línea dorada delgada arriba */
+    border-top: 3px solid var(--buffel-gold); 
 }
 
 .footer-brand {
@@ -54,7 +53,7 @@
 
 .team-names {
     font-size: 0.85rem;
-    color: #fff; /* Nombres en blanco puro para que resalten un poco más */
+    color: #fff; 
 }
 
 .separator {
@@ -65,7 +64,7 @@
 
 .footer-bottom {
     font-size: 0.75rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Línea divisoria muy tenue */
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
     color: rgba(255, 255, 255, 0.4);
 }
 
